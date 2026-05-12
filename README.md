@@ -1,4 +1,6 @@
 # Visual Recognition HW3
+- Student ID: 112550103
+- Name: 游翔宇
 ## Introduction
 This homework studies instance segmentation on colored medical cell images. Each test image must be converted into a list of detected cell instances, where every instance contains a category label, a confidence score, a bounding box, and a COCO-style run-length encoded binary mask. The official metric is AP50, i.e. average precision at mask IoU 0.50, over four foreground cell categories.
 
